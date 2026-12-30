@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "orbital_designator",
+  "version": "1.0.0",
+  "name": "Alien Orbital Designator",
+  "description": "Орбитальный удар с НЛО и кинематографичной катсценой.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.orbital.OrbitalMod"],
+    "client": ["com.example.orbital.client.OrbitalClient"]
+  },
+  "mixins": ["orbital_designator.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

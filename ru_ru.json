@@ -1,0 +1,8 @@
+{
+  "item.orbital_designator.designator": "Орбитальный инопланетный целеуказатель",
+  "itemGroup.orbital_designator": "Инопланетное оружие",
+  "message.orbital_designator.no_target": "Цель не найдена (дальность 150 блоков)",
+  "message.orbital_designator.busy": "Орбитальный корабль ещё занят",
+  "hud.orbital_designator.skip": "Shift — пропустить",
+  "item.orbital_designator.zeus_call_pistol": "Пистолет Зевса"
+}

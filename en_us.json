@@ -1,0 +1,8 @@
+{
+  "item.orbital_designator.designator": "Alien Orbital Designator",
+  "itemGroup.orbital_designator": "Alien Weapons",
+  "message.orbital_designator.no_target": "No target found (range: 150 blocks)",
+  "message.orbital_designator.busy": "The mothership is still busy",
+  "hud.orbital_designator.skip": "Shift to skip",
+  "item.orbital_designator.zeus_call_pistol": "Zeus Call Pistol"
+}
